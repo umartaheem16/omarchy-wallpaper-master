@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "edwin.wallhaven",
+  "name": "Wallhaven",
+  "version": "1.0.0",
+  "author": "Edwin Krisnha",
+  "license": "MIT",
+  "description": "Automatically rotate the desktop background with toplist wallpapers from wallhaven.cc",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Wallhaven",
+    "description": "Rotate wallpapers from wallhaven.cc",
+    "category": "Appearance",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
