@@ -498,7 +498,8 @@ Item {
       // ── Current wallpaper ──
       Rectangle {
         width: parent.width
-        height: Math.round(width * 9 / 16)
+        implicitHeight: Math.round(width * 9 / 16)
+        height: implicitHeight
         radius: Style.cornerRadius
         color: Util.alpha(root.foreground, 0.06)
         clip: true
